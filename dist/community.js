@@ -3,7 +3,8 @@ const SeenHub=(()=>{
  const id=seenCreateId(),peers=new Map(),reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;let local={scene:'lobby',x:9.4,y:4.5,heading:-Math.PI/2,posture:0,jump:0},channel,client,connected=false,lastSent=0,lastNpc=0,revision=0,lastPacket='',commentRefresh=null,commentTimer,roomName='lobby',entered=false;
  const localMode=window.SEEN_COMMUNITY?.mode==='local',commentMemory=new Map();
  function localComments(article){
-  let rows=commentMemory.get(article)||[];
+  if(commentMemory.has(article))return commentMemory.get(article);
+  let rows=[];
   try{const stored=JSON.parse(localStorage.getItem('seen03:comments:'+article)||'[]');if(Array.isArray(stored))rows=stored.filter(r=>r&&typeof r.author==='string'&&typeof r.body==='string'&&typeof r.created_at==='string').slice(0,50)}catch{}
   return rows;
  }

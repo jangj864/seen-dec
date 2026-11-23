@@ -2,7 +2,7 @@
 const $ = (q, root = document) => root.querySelector(q);
 const $$ = (q, root = document) => [...root.querySelectorAll(q)];
 const escapeHTML = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const storage = {get(key,fallback){try{return JSON.parse(localStorage.getItem('seen02:'+key))??fallback}catch{return fallback}},set(key,value){try{localStorage.setItem('seen02:'+key,JSON.stringify(value));return true}catch{return false}}};
+const storage = {get(key,fallback){try{return JSON.parse(localStorage.getItem('seen03:'+key))??fallback}catch{return fallback}},set(key,value){try{localStorage.setItem('seen03:'+key,JSON.stringify(value));return true}catch{return false}}};
 // Canvas text has no CSS wrapping: split oversized Korean/Latin tokens by grapheme.
 function wrapCardText(ctx,text,maxWidth){
  const lines=[];let line='';
