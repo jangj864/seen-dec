@@ -1,0 +1,93 @@
+[
+  {
+    "id": "macaulay-culkin",
+    "actor": "Macaulay Culkin",
+    "file": "home-alone.jpg",
+    "source": "https://family.20thcenturystudios.com/movies/home-alone",
+    "credit": "20th Century Studios",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "will-ferrell",
+    "actor": "Will Ferrell",
+    "file": "quiz-elf-buddy.jpg",
+    "source": "https://www.warnerbros.com/movies/elf",
+    "credit": "Warner Bros. Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally.",
+    "original": "https://irs.www.warnerbros.com/gallery-v2-jpeg/elf_photo_1-1221205497.jpg"
+  },
+  {
+    "id": "david-harbour",
+    "actor": "David Harbour",
+    "file": "violent-night-poster.webp",
+    "source": "https://www.violentnightmovie.com/",
+    "credit": "Universal Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "pedro-pascal",
+    "actor": "Pedro Pascal",
+    "file": "behemoth-poster.jpg",
+    "source": "https://www.searchlightpictures.com/behemoth",
+    "credit": "Searchlight Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "olivia-wilde",
+    "actor": "Olivia Wilde",
+    "file": "behemoth-poster.jpg",
+    "source": "https://www.searchlightpictures.com/behemoth",
+    "credit": "Searchlight Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "dwayne-johnson",
+    "actor": "Dwayne Johnson",
+    "file": "jumanji-poster.jpg",
+    "source": "https://jumanji.movie/",
+    "credit": "Columbia Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "karen-gillan",
+    "actor": "Karen Gillan",
+    "file": "jumanji-poster.jpg",
+    "source": "https://jumanji.movie/",
+    "credit": "Columbia Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "jack-black",
+    "actor": "Jack Black",
+    "file": "jumanji-poster.jpg",
+    "source": "https://jumanji.movie/",
+    "credit": "Columbia Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "kevin-hart",
+    "actor": "Kevin Hart",
+    "file": "jumanji-poster.jpg",
+    "source": "https://jumanji.movie/",
+    "credit": "Columbia Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  },
+  {
+    "id": "james-stewart",
+    "actor": "James Stewart",
+    "file": "wonderful-life.jpg",
+    "source": "https://www.swank.com/business/details/14771-its-a-wonderful-life",
+    "credit": "Paramount Pictures / Swank Motion Pictures",
+    "rights": "Studio publicity artwork. Copyright remains with the respective rights holders.",
+    "changes": "An eye detail is displayed in the quiz; the source image is stored locally."
+  }
+]

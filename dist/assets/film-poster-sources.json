@@ -1,0 +1,92 @@
+{
+  "edition": "ISSUE 03 / DECEMBER 2026",
+  "checkedAt": "2026-11-15",
+  "display": "Original SEEN template. Portrait 2:3 poster frames; complete source artwork fitted without cropping or stretching.",
+  "dataPolicy": "US theatrical dates and studio synopses manually verified against linked official sources on checkedAt. This static local edition does not claim an automatically updating live API.",
+  "posters": [
+    {
+      "file": "violent-night-poster.webp",
+      "credit": "Universal Pictures",
+      "source": "https://www.violentnightmovie.com/",
+      "imageUrl": "https://www.universalpictures.com/assets/f1bb5e9f-895b-4f39-acdc-0c623655e23d.webp",
+      "releaseDate": "4 December 2026",
+      "territory": "US",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "file": "behemoth-poster.jpg",
+      "credit": "Searchlight Pictures",
+      "source": "https://www.searchlightpictures.com/behemoth",
+      "imageUrl": "https://cdn.craft.cloud/1103379d-4ffe-42c9-aa61-6a0f9497fce6/assets/film/behemoth/BEH_InTheater_27x40_Costume_MECH_FIN.jpg?fit=contain&width=800&s=ZpUpzDepzu61GoRHkKU6evMLCqDz-4aWXxwZzm25A08",
+      "releaseDate": "4 December 2026",
+      "territory": "US",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "file": "doomsday-poster.jpg",
+      "credit": "Marvel Studios",
+      "source": "https://movies.disney.com/avengers-doomsday",
+      "imageUrl": "https://lumiere-a.akamaihd.net/v1/images/p_movies_avengersdoomsday_d23update_poster_v1_2b797e84.jpeg",
+      "releaseDate": "18 December 2026",
+      "territory": "US",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "file": "dune-three-poster.jpg",
+      "credit": "Warner Bros. Pictures / Legendary",
+      "source": "https://www.dunemovie.com/home/",
+      "imageUrl": "https://www.dunemovie.com/toolkit/media/official_art/DUNE3_VERT_STANDOFF_2764x4096_DOM.jpg",
+      "releaseDate": "18 December 2026",
+      "territory": "US",
+      "checkedAt": "2026-11-15",
+      "artworkSource": "https://www.dunemovie.com/toolkit/"
+    },
+    {
+      "file": "jumanji-poster.jpg",
+      "credit": "Columbia Pictures",
+      "source": "https://jumanji.movie/",
+      "imageUrl": "https://jumanji.movie/images/synopsis_poster.jpg",
+      "releaseDate": "25 December 2026",
+      "territory": "US",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "file": "home-alone-poster.jpg",
+      "credit": "20th Century Studios",
+      "source": "https://family.20thcenturystudios.com/movies/home-alone",
+      "imageUrl": "https://lumiere-a.akamaihd.net/v1/images/image_ed8d7a4e.jpeg"
+    },
+    {
+      "file": "elf-poster.jpg",
+      "credit": "Warner Bros. Pictures",
+      "source": "https://www.warnerbros.com/movies/elf",
+      "imageUrl": "https://irs.www.warnerbros.com/keyart-png/movies/media/browser/elf_keyart.png"
+    },
+    {
+      "file": "wonderful-life-poster.jpg",
+      "credit": "Paramount Pictures / Swank Motion Pictures",
+      "source": "https://www.swank.com/business/details/14771-its-a-wonderful-life",
+      "imageUrl": "https://swank-g2a8fpehd3d5hhey.a03.azurefd.net/swank/prod-film/adf75989-0683-459d-8ab6-88e37f6e484f/63ef6a1f-9b8b-480e-ac77-3a6f9e2b4bd5/one-sheet.jpg?width=800&height=1200&mode=max&format=jpg"
+    }
+  ],
+  "articleImages": [
+    {
+      "file": "home-alone.jpg",
+      "credit": "20th Century Studios",
+      "source": "https://family.20thcenturystudios.com/movies/home-alone",
+      "imageUrl": "https://lumiere-a.akamaihd.net/v1/images/image_86dd5e23.jpeg"
+    },
+    {
+      "file": "elf.jpg",
+      "credit": "Warner Bros. Pictures",
+      "source": "https://www.warnerbros.com/movies/elf",
+      "imageUrl": "https://irs.www.warnerbros.com/gallery-v2-jpeg/elf_photo_4-289099308.jpg"
+    },
+    {
+      "file": "wonderful-life.jpg",
+      "credit": "Paramount Pictures / Swank Motion Pictures",
+      "source": "https://www.swank.com/business/details/14771-its-a-wonderful-life",
+      "imageUrl": "https://media1.swank.com/Assets/0000001560/SceneArt/en/0001564-SceneArt-IT'S-A-WONDERFUL-LIFE_1607x1000.jpg"
+    }
+  ]
+}

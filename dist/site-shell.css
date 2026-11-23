@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&display=swap');
+/* Shared full-width chrome for the cinema and paper edition. */
+.site-header,.site-footer{box-sizing:border-box;width:100%;margin:0;padding-inline:4%;background:#eee8db;color:#25251f;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-header{height:104px;border:0;border-bottom:1px solid #29271f36;position:relative;z-index:2}
+.site-header .logo{display:block;font:900 58px/.8 'Barlow Condensed',sans-serif;letter-spacing:-2px;text-decoration:none;color:inherit}
+.site-header .issue{display:flex;align-items:center;gap:17px;font-size:11px;letter-spacing:1.5px;white-space:nowrap}
+.site-header .issue i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#d92f28}
+.site-header button{display:flex;align-items:center;border:0;background:none;color:inherit;padding:0;font:700 11px 'DM Sans',sans-serif;letter-spacing:1px;cursor:pointer;white-space:nowrap;margin:0}
+.site-header button span{margin-left:22px;font-size:22px}
+.site-footer{height:58px;border:0;border-top:1px solid #29271f36;font-size:9px;letter-spacing:1px;padding-block:0}
+.site-footer a{text-decoration:none;color:inherit;border-bottom:1px solid #777;padding-bottom:3px;white-space:nowrap}
+#issue-menu{max-height:calc(100dvh - 120px);overflow-y:auto;top:104px;right:4%}
+#issue-menu button{display:block;border:0;border-bottom:1px solid var(--line);width:100%;padding:12px 25px;text-align:left;background:none;font-size:13px;color:inherit;cursor:pointer}
+@media(max-width:700px){.site-header{height:78px}.site-header .logo{font-size:42px}.site-header .issue{display:none}.site-footer{height:50px;font-size:7px;gap:12px}.site-footer .foot-center{display:none}.site-header button{font-size:10px}.site-header button span{margin-left:16px}#issue-menu{top:78px;max-height:calc(100dvh - 94px)}}
+
+/* Compact shared navigation leaves more room for the cinema itself. */
+.site-header{height:64px;gap:16px}
+.site-header .logo{font-size:40px;letter-spacing:-1.4px}
+.site-header .issue{font-size:9px;letter-spacing:1px;gap:12px}
+.site-header button{font-size:9px;letter-spacing:.8px}
+.site-header button span{font-size:18px;margin-left:14px}
+.site-footer{height:38px;font-size:8px;letter-spacing:.7px}
+.site-footer .foot-center{display:none}
+#issue-menu{top:64px;max-height:calc(100dvh - 80px)}
+.cinema-page>main{height:calc(100dvh - 102px);min-height:0}
+@media(max-width:700px){.site-header{height:56px}.site-header .logo{font-size:34px}.site-header button{font-size:9px}.site-footer{height:34px;font-size:7px}.cinema-page>main{height:calc(100dvh - 90px)}#issue-menu{top:56px;max-height:calc(100dvh - 72px)}}
+
+/* The persistent header belongs to the current room, without a second title bar. */
+.cinema-page[data-scene="screening"]>.site-header{background:#191818;color:#f6edda;border-bottom-color:#ffffff1a}
+.cinema-page[data-scene="arcade-room"]>.site-header{background:#203527;color:#e9d5aa;border-bottom-color:#82926d55}
+.cinema-page[data-scene="screening"]>.site-header .issue i,.cinema-page[data-scene="arcade-room"]>.site-header .issue i{background:#d2b279}
+.cinema-page[data-scene="screening"]>.site-header :focus-visible,.cinema-page[data-scene="arcade-room"]>.site-header :focus-visible{outline-color:#d2b279}
+
+/* A single X icon replaces verbose close/return controls in every popup. */
+button.icon-close{display:inline-grid;place-items:center;width:32px;height:32px;min-width:32px;flex:0 0 32px;padding:0;border:0;background:transparent;color:inherit;line-height:1;cursor:pointer}
+.close-icon{display:block;width:18px;height:18px;pointer-events:none}.close-icon path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+button.article-end.icon-close,button[data-close-reading].icon-close{display:grid;margin:28px auto}
+.cinema-page[data-scene="arcade-room"]>.site-header{background:#222239;color:#efdbf2;border-bottom-color:#9e82b433}
+/* One saved language preference across the cinema and magazine. */
+.language-toggle{border:1px solid currentColor!important;border-radius:6px!important;background:transparent!important;color:inherit!important;font:600 10px/1.3 'DM Sans','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif!important;padding:6px 8px!important;min-height:30px;white-space:nowrap;cursor:pointer;flex:0 0 auto;letter-spacing:0!important}.site-header .language-toggle{margin-left:auto}.welcome-top .language-toggle{margin-left:10px}.welcome-top{gap:12px}.game-toolbar .language-toggle,.film-detail-top .language-toggle,.screen-article-toolbar .language-toggle,.upcoming-toolbar .language-toggle,.article-toolbar .language-toggle{margin-left:auto;margin-right:4px}.language-toggle:hover{background:#af99731a!important}
+html[lang="ko"]{word-break:keep-all;overflow-wrap:break-word}html[lang="ko"] .screen-article-header h2,html[lang="ko"] .article-header h2{line-height:1.25}html[lang="ko"] .screen-article-header>p,html[lang="ko"] .article-deck{font-style:normal;line-height:1.85}html[lang="ko"] .welcome-body h1{font-size:clamp(32px,5vw,48px);line-height:1.2}html[lang="ko"] .program-cards strong{font-size:22px;line-height:1.35}
+@media(max-width:700px){.site-header{gap:7px}.site-header .language-toggle,.screen-article-toolbar .language-toggle{font-size:8px!important;padding:5px 6px!important;min-height:30px}.cinema-page .community-badge{max-width:58px;margin-right:0}.cinema-page .sound-toggle{margin-right:0;font-size:6px!important;padding:6px!important}.cinema-page .site-header #index-toggle{font-size:8px}.cinema-page .site-header #index-toggle span{margin-left:4px}.welcome-top>span{letter-spacing:0}.welcome-top .language-toggle{font-size:9px!important;margin-left:0}html[lang="ko"] .program-cards strong{font-size:19px}html[lang="ko"] .site-footer{font-size:7px;letter-spacing:0}}
+@media(max-width:360px){.cinema-page .community-badge{font-size:5px;max-width:45px}.cinema-page .site-header{padding-inline:10px;gap:5px}.cinema-page .site-header .logo{font-size:29px}.cinema-page .site-header #index-toggle{font-size:7px}}
+
+#npc-dialog>.language-toggle{position:absolute;right:46px;top:9px;min-height:25px;padding:3px 5px!important;font-size:8px!important}#npc-dialog:has(>.language-toggle) .talk-role{padding-right:70px}#game-confirm>.language-toggle{position:absolute;top:12px;right:12px;font-size:9px!important}.dialog-toolbar>.language-toggle{margin-left:auto;margin-right:10px}html[lang="ko"] .screen-article-header>p,html[lang="ko"] .article-deck{font-family:'DM Sans','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif!important;font-style:normal!important}
+html[lang="ko"] .masthead h1{white-space:nowrap;word-break:normal;overflow-wrap:normal}html[lang="ko"] .cover-copy h2{letter-spacing:-.035em;line-height:1.1}html[lang="ko"] .article-body,html[lang="ko"] .screen-article-body{line-height:1.9}
+html[lang="ko"] .quiz-layout>*,html[lang="ko"] .together>*,html[lang="ko"] .pass-layout>*{min-width:0}
+@media(max-width:700px){html[lang="ko"] .quiz-layout{grid-template-columns:minmax(0,1fr)}html[lang="ko"] .quiz-layout h2,html[lang="ko"] .ballot-copy h2{font-size:clamp(38px,11vw,64px);line-height:1.2}html[lang="ko"] .last-scene h2{font-size:clamp(34px,10vw,49px);line-height:1.25}}
+@media(max-width:360px){.masthead h1{font-size:38.8vw;padding-right:0}}
+
+/* Korean typography: neutral interface, warm editorial serif accents. */
+@font-face{font-family:Pretendard;src:url('assets/fonts/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+html[lang="ko"]{--sans:'Pretendard',sans-serif;--condensed:'Pretendard',sans-serif;--serif:'Noto Serif KR',serif}
+html[lang="ko"] body,html[lang="ko"] button,html[lang="ko"] input,html[lang="ko"] select,html[lang="ko"] textarea,html[lang="ko"] .site-header,html[lang="ko"] .site-footer,html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] .language-toggle{font-family:'Pretendard',sans-serif!important}
+html[lang="ko"] .site-header .logo,html[lang="ko"] .masthead h1{font-family:'Barlow Condensed',sans-serif!important}
+html[lang="ko"] .screen-article-header>p,html[lang="ko"] .article-deck,html[lang="ko"] blockquote,html[lang="ko"] .pullquote{font-family:'Noto Serif KR',serif!important;font-style:normal;letter-spacing:-.025em;line-height:1.85}
+/* Shared chrome follows room state, including transitions back to the lobby. */
+.cinema-page>.site-footer{transition:background-color .2s,color .2s,border-color .2s}
+.cinema-page[data-scene="screening"]>.site-footer{background:#191818;color:#f6edda;border-top-color:#ffffff1a}
+.cinema-page[data-scene="arcade-room"]>.site-footer{background:#222239;color:#efdbf2;border-top-color:#9e82b433}
+.cinema-page>.site-footer a{border-bottom-color:currentColor}
+.cinema-page>.site-footer a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+/* Korean bitmap lettering is reserved for the arcade map signs. */
+@font-face{font-family:'SEEN Korean Pixel';src:url('assets/fonts/neodgm.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+#game-confirm{height:fit-content;min-height:0}
+#game-confirm .game-confirm-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+#game-confirm .game-confirm-actions button{height:auto;min-height:44px}
+html[lang="ko"] .arcade-room-intro,html[lang="ko"] .arcade-room-intro *,html[lang="ko"] .arcade-near{font-family:'SEEN Korean Pixel',monospace!important;font-weight:400;font-synthesis:none;letter-spacing:0;word-spacing:0}
+
+/* Identity already appears above the speaker; the bubble holds only speech and replies. */
+#npc-dialog{padding:12px}
+#npc-dialog .talk-line{margin:0 0 10px;padding-right:30px;flex:0 0 auto}
+#npc-dialog .talk-options{gap:5px}
+#npc-dialog .talk-options button{min-height:32px;padding:7px 10px}
+#npc-dialog .talk-options{max-height:none;padding-right:3px}
+#npc-dialog .talk-close{position:absolute;top:8px;right:8px;margin:0;width:28px;height:28px;min-width:28px}
+#npc-dialog .talk-options::-webkit-scrollbar{width:4px}
+#npc-dialog .talk-options::-webkit-scrollbar-track{background:#eee4cf;border-radius:4px}
+#npc-dialog .talk-options::-webkit-scrollbar-thumb{background:#a38d69;border-radius:4px}
+#npc-dialog .talk-options{scrollbar-width:thin;scrollbar-color:#a38d69 #eee4cf}
+@media(max-height:600px){#npc-dialog .talk-line{font-size:11px;line-height:1.4;margin-bottom:8px}#npc-dialog .talk-options button{min-height:29px;padding:6px 8px;font-size:10px}}
+
+@media(max-width:700px){.ballot-copy h2{font-size:clamp(42px,12vw,64px);line-height:1.05}}
+
+/* Stronger Korean wayfinding and a more legible cinema introduction. */
+#screening .room-help .room-context,#screening .auditorium-bottom #seat-label{font-weight:800}
+html[lang="ko"] #screening .room-context,html[lang="ko"] #screening #seat-label{font-family:'Pretendard',sans-serif}
+html[lang="ko"] #lobby-scene .corner-note strong{font-family:'Noto Serif KR',serif;font-weight:700}
+#lobby-scene .intro>.eyebrow{display:block;font-size:12px;line-height:1.5;letter-spacing:.06em}
+@media(max-width:700px){#lobby-scene .intro>.eyebrow{font-size:10px;letter-spacing:.03em}}
+.map-upcoming-sign{white-space:nowrap;letter-spacing:0}
+
+/* Anchor the arcade progress row close to the cabinet's lower edge. */
+#game-room .arcade-controls{min-height:0;padding:9px 3px 0;align-items:center}
+#game-room .arcade-controls b{font-size:9px;line-height:1.5}
+
+@media(max-width:700px){#game-room .arcade-controls{padding-top:8px}#game-room .arcade-controls b{font-size:7px}}
+@media(max-height:600px){#game-room .arcade-controls{padding-top:5px}#game-room .arcade-controls b{font-size:7px}}
+
+/* A warm cinema lightbox, set into a dark metal frame with a red marquee trim. */
+.map-upcoming-sign{border-color:#344333;border-radius:1px;background:linear-gradient(180deg,#fff8e5,#f2dfb4);color:#653b2c;font-weight:800;box-shadow:inset 0 0 7px #ffe4a877;letter-spacing:0}
+.map-upcoming-sign::after{content:'';position:absolute;left:0;right:0;top:0;height:var(--sign-trim,1px);background:#b14d38;pointer-events:none}
+.map-upcoming-sign:hover{background:linear-gradient(180deg,#fffdf2,#f6e6c5);color:#9a3d2e}
+.map-upcoming-sign:focus-visible{outline-color:#b14d38}
