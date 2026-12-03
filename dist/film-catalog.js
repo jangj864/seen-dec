@@ -184,13 +184,13 @@ const SeenFilmCatalog=(()=>{
     "title": "Home Alone",
     "director": "Chris Columbus / 1990",
     "image": "home-alone-poster",
-    "note": "Kevin’s perfect day alone is funny because it cannot last. Home Alone lets freedom turn into a wish for somebody to come back.",
+    "note": "Kevin can finally eat what he wants and watch whatever is on. The trouble starts when the empty house stops being fun.",
     "prompt": "Who would you watch this Christmas classic with?",
     "link": "https://www.20thcenturystudios.com/movies/home-alone",
     "source": "Film information",
     "korean": {
       "title": "나 홀로 집에",
-      "synopsis": "케빈의 완벽한 하루가 웃긴 것은 그 시간이 영원할 수 없기 때문이다. 자유는 어느새 누군가 돌아오기를 바라는 마음으로 바뀐다.",
+      "synopsis": "먹고 싶은 것을 먹고, 보고 싶은 것을 마음껏 보는 케빈. 문제는 텅 빈 집이 더 이상 신나지 않을 때 시작된다.",
       "titleStatus": "official",
       "source": "https://www.20thcenturystudios.com/movies/home-alone",
       "question": "이 크리스마스 영화를 누구와 함께 보고 싶나요?"
@@ -204,13 +204,13 @@ const SeenFilmCatalog=(()=>{
     "title": "Elf",
     "director": "Jon Favreau / 2003",
     "image": "elf-poster",
-    "note": "Buddy arrives in New York dressed for another world. His greatest disruption is taking other people seriously.",
+    "note": "Will Ferrell never lets Buddy in on the joke. Watch the faces of the people trying to deal with him.",
     "prompt": "Who would you watch this Christmas classic with?",
     "link": "https://www.warnerbros.com/movies/elf",
     "source": "Film information",
     "korean": {
       "title": "엘프",
-      "synopsis": "다른 세계의 옷을 입고 뉴욕에 도착한 버디. 그가 일으키는 가장 큰 소동은 타인을 진지하게 대하는 태도다.",
+      "synopsis": "윌 페럴이 연기하는 버디는 자신이 우스워 보인다는 사실을 모른다. 그를 상대하는 사람들의 표정을 함께 보면 더 재미있다.",
       "titleStatus": "official",
       "source": "https://www.warnerbros.com/movies/elf",
       "question": "이 크리스마스 영화를 누구와 함께 보고 싶나요?"
@@ -224,13 +224,13 @@ const SeenFilmCatalog=(()=>{
     "title": "It’s a Wonderful Life",
     "director": "Frank Capra / 1946",
     "image": "wonderful-life-poster",
-    "note": "George Bailey counts the places he never reached. His neighbours offer another way to measure a life.",
+    "note": "Before its famous Christmas ending, It’s a Wonderful Life spends years showing us why George Bailey is tired.",
     "prompt": "Who would you watch this Christmas classic with?",
     "link": "https://www.paramountmovies.com/movies/its-a-wonderful-life",
     "source": "Film information",
     "korean": {
       "title": "멋진 인생",
-      "synopsis": "조지 베일리는 가보지 못한 곳으로 자신의 삶을 센다. 이웃들은 삶을 헤아리는 또 다른 방법을 보여준다.",
+      "synopsis": "유명한 크리스마스 결말에 이르기 전, 〈멋진 인생〉은 조지 베일리가 왜 지쳤는지 오랫동안 보여준다.",
       "titleStatus": "official",
       "source": "https://www.paramountmovies.com/movies/its-a-wonderful-life",
       "question": "이 크리스마스 영화를 누구와 함께 보고 싶나요?"
